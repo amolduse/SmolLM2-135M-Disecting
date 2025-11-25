@@ -1,0 +1,6 @@
+*.pt
+train Old.py
+train_old.py
+checkpoints/
+final_model/
+__pycache__/
